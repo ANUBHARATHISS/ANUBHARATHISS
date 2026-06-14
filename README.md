@@ -13,7 +13,7 @@
 I'm a **Computer Science Engineering student** at Saveetha Engineering College with a strong foundation in **Java, Data Structures & Algorithms, and Object-Oriented Programming**. I build clean frontend interfaces and have hands-on experience in **Data Science with AI** through my internship. I'm also **AWS Cloud certified**, passionate about writing efficient code and solving real-world problems.
 
 - 🎓 **B.E. CSE** — Saveetha Engineering College
-- 💼 **Intern** — Data Science with AI
+- 💼 **Internship** — Data Science with AI
 - ☁️ **AWS Certified** — Cloud Foundations & Cloud Practitioner Essentials
 - 🔭 Actively practising **DSA** and sharpening **Java & OOPs** skills
 - 🚀 Placement-ready and eager to contribute to impactful software teams
@@ -85,7 +85,7 @@ I'm a **Computer Science Engineering student** at Saveetha Engineering College w
 | ✅ AWS Academy Graduate — **Cloud Foundations** | Amazon Web Services |
 | ✅ AWS Academy Trained Badge — **Cloud Foundations** | Amazon Web Services |
 | ✅ **AWS Cloud Practitioner Essentials** | Amazon Web Services |
-| ✅ Internship Completion — **Data Science with AI** | — |
+| ✅ Internship Completion — **Data Science with AI** | Arjun vision tech |
 
 ---
 
