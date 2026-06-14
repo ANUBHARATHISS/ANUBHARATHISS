@@ -46,13 +46,6 @@ I'm a **Computer Science Engineering student** at Saveetha Engineering College w
   <img height="45" width="45" src="https://img.icons8.com/color/48/000000/javascript.png" title="JavaScript"/>
 </p>
 
-### 🧩 Core Concepts
-| Skill | Proficiency |
-|---|---|
-| Data Structures & Algorithms (DSA) | ⭐⭐⭐⭐ |
-| Object-Oriented Programming (OOPs) | ⭐⭐⭐⭐ |
-| Problem Solving | ⭐⭐⭐⭐ |
-
 ### 🌐 Frontend Development
 <p>
   <img height="45" width="45" src="https://img.icons8.com/color/48/000000/html-5.png" title="HTML5"/>
