@@ -1,22 +1,20 @@
-<h1 align="center">Hi, I'm ANUBHARATHI SS 👋</h1>
+<h1 align="center">Hi there, I'm ANUBHARATHI SS 👋</h1>
 
-<h3 align="center">☕ Java Developer &nbsp;|&nbsp; 🧠 DSA & OOPs &nbsp;|&nbsp; 🌐 Frontend &nbsp;|&nbsp; ☁️ AWS Cloud Certified &nbsp;|&nbsp; CSE @ Saveetha Engineering College</h3>
+<h3 align="center">Java Developer • DSA Enthusiast • CSE Student @ Saveetha Engineering College</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Java+Developer+%7C+DSA+%26+OOPs;Frontend+Developer+%7C+HTML+%2B+CSS+%2B+JS;AWS+Cloud+Certified+%7C+Cloud+Foundations;Data+Science+%26+AI+Intern;Aspiring+Software+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=500&lines=Java+Developer;DSA+Enthusiast;Data+Science+%26+AI+Intern;CSE+%40+Saveetha+Engineering+College" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science Engineering student** at Saveetha Engineering College with a strong foundation in **Java, Data Structures & Algorithms, and Object-Oriented Programming**. I build clean frontend interfaces and have hands-on experience in **Data Science with AI** through my internship. I'm also **AWS Cloud certified**, passionate about writing efficient code and solving real-world problems.
-
-- 🎓 **B.E. CSE** — Saveetha Engineering College
-- 💼 **Internship** — Data Science with AI
-- ☁️ **AWS Certified** — Cloud Foundations & Cloud Practitioner Essentials
-- 🔭 Actively practising **DSA** and sharpening **Java & OOPs** skills
-- 🚀 Placement-ready and eager to contribute to impactful software teams
+- 🎓 Computer Science Engineering Student at **Saveetha Engineering College**
+- 💼 Completed Internship in **Data Science with AI**
+- 🔭 Currently learning and practicing **Data Structures & Algorithms**
+- 🚀 Aspiring Software Engineer with a passion for problem-solving
+- ⚡ Fun fact: I love turning complex problems into elegant code!
 
 ---
 
@@ -38,56 +36,32 @@ I'm a **Computer Science Engineering student** at Saveetha Engineering College w
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-### 💻 Languages
+### Languages & Concepts
 <p>
   <img height="45" width="45" src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" title="Java"/>
   <img height="45" width="45" src="https://img.icons8.com/color/48/000000/javascript.png" title="JavaScript"/>
 </p>
 
-### 🌐 Frontend Development
+> 💡 Strong foundation in **DSA** and **OOPs** principles using Java
+
+### Web
 <p>
   <img height="45" width="45" src="https://img.icons8.com/color/48/000000/html-5.png" title="HTML5"/>
   <img height="45" width="45" src="https://img.icons8.com/color/48/000000/css3.png" title="CSS3"/>
-  <img height="45" width="45" src="https://img.icons8.com/color/48/000000/javascript.png" title="JavaScript"/>
 </p>
 
-### 🗄️ Database
+### Database
 <p>
   <img height="45" width="45" src="https://img.icons8.com/color/48/000000/mysql-logo.png" title="SQL / MySQL"/>
 </p>
 
-### 🔧 Version Control
+### Version Control
 <p>
   <img height="45" width="50" src="https://img.icons8.com/color/50/000000/git.png" title="Git"/>
   <img height="45" width="45" src="https://img.icons8.com/material-outlined/48/000000/github.png" title="GitHub"/>
 </p>
-
-### ☁️ Cloud
-<p>
-  <img height="45" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-</p>
-
----
-
-## 🏅 Certifications & Achievements
-
-| 🏆 Certification | 🏢 Issuer |
-|---|---|
-| ✅ AWS Academy Graduate — **Cloud Foundations** | Amazon Web Services |
-| ✅ AWS Academy Trained Badge — **Cloud Foundations** | Amazon Web Services |
-| ✅ **AWS Cloud Practitioner Essentials** | Amazon Web Services |
-| ✅ Internship Completion — **Data Science with AI** | Arjun vision tech |
-
----
-
-## 💼 Internship Experience
-
-### 📌 Data Science with AI — Intern
-- Gained hands-on experience in **data analysis, machine learning concepts and AI workflows**
-- Applied Python-based tools and techniques for real-world data problems
-- Strengthened understanding of how **AI integrates with software development**
 
 ---
 
@@ -123,10 +97,19 @@ I'm a **Computer Science Engineering student** at Saveetha Engineering College w
 
 ---
 
+## 🏅 Achievements & Highlights
+
+- ✅ Completed **Data Science with AI** Internship
+- 💡 Consistent **DSA Practice** on LeetCode
+- 🎯 Placement-ready with strong foundation in **Java & OOP**
+- 🌟 CSE student at **Saveetha Engineering College**
+
+---
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ANUBHARATHISS&label=Profile+Views&color=00c9ff&style=flat" alt="Profile Views" />
 </p>
 
 <p align="center">
-  <i>"First, solve the problem. Then, write the code." — John Johnson</i>
+  <i>"Code is not just syntax — it's logic, creativity, and persistence."</i>
 </p>
